@@ -1,0 +1,4 @@
+out/
+*.class
+courses.txt
+.DS_Store
